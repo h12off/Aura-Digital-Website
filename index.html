@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Digital - Creative Marketing Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-dark': '#0a0a1a',
+              'brand-light-dark': '#1a1a2e',
+              'brand-primary': '#00f5d4',
+              'brand-secondary': '#9b5de5',
+              'brand-accent': '#f15bb5',
+            },
+            animation: {
+              'text-gradient': 'text-gradient 5s linear infinite',
+              'spotlight': 'spotlight 8s infinite',
+            },
+            keyframes: {
+              'text-gradient': {
+                'to': {
+                  'backgroundPosition': '200% center',
+                },
+              },
+               'spotlight': {
+                '0%': { 'opacity': '0', 'transform': 'translate(-50%, -50%) scale(0.5)' },
+                '50%': { 'opacity': '0.3' },
+                '100%': { 'opacity': '0', 'transform': 'translate(-50%, -50%) scale(2)' },
+              },
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react/": "https://esm.sh/react@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
